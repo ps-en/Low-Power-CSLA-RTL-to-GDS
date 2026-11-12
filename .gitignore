@@ -1,0 +1,13 @@
+*.log
+*.log*
+*.cmd*
+*.rcdb.d/
+*.tif.gz
+*.rs.fp*
+nanoroute_tmp*/
+extLogDir/
+.cadence/
+.mmmc*
+.AAE*
+.pathgroupConstr*
+*~
