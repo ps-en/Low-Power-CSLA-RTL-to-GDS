@@ -1,0 +1,72 @@
+# PPCMD 1 
+# sroute -connect { corePin floatingStripe } -layerChangeRange { Metal1 Metal6 } -blockPinTarget { nearestRingStripe nearestTarget } -padPinPortConnect { allPort oneGeom } -stripeSCpinTarget { blockring padring ring stripe ringpin blockpin } -checkAlignedSecondaryPin 1 -blockPin useLef -allowJogging 1 -crossoverViaBottomLayer Metal1 -allowLayerChange 1 -targetViaTopLayer Metal6 -crossoverViaTopLayer Metal6 -targetViaBottomLayer Metal1 -nets { VSS VDD }
+# 4 
+# 16 
+# 0 
+# 0 
+# 0 
+# 0 
+# BOX_LIST 
+# END_BOX_LIST 
+# NET_INFO_LIST 
+# END_NET_INFO_LIST 
+# END_PPCMD 1 
+
+# PPCMD 2 
+# addRing -nets {VDD VSS} -type core_rings -follow core -layer {top Metal5 bottom Metal5 left Metal6 right Metal6} -width 1.0 -spacing 0.5 -offset 0.5 -center 1 -jog_distance 0.3 -threshold 0.3 -layer_top Metal5 -layer_bottom Metal5 -layer_left Metal6 -layer_right Metal6 -width_top {1.0} -width_bottom {1.0} -width_left {1.0} -width_right {1.0} -spacing_top {0.5} -spacing_bottom {0.5} -spacing_left {0.5} -spacing_right {0.5} -offset_top {0.5} -offset_bottom {0.5} -offset_left {0.5} -offset_right {0.5} -stacked_via_top_layer Metal6 -stacked_via_bottom_layer Metal1
+# 3 
+# 32 
+# 1 
+# 0 
+# 0 
+# 0 
+# BOX_LIST 
+# END_BOX_LIST 
+# NET_INFO_LIST 
+# VSS 2000 5 1 0 0 0 0 0 
+# RING_PT_INFO_LIST 
+# 35465 2560 35465 60600 
+# END_RING_PT_INFO_LIST 
+# VSS 2000 6 1 0 0 0 0 0 
+# RING_PT_INFO_LIST 
+# 2560 31580 68370 31580 
+# END_RING_PT_INFO_LIST 
+# VDD 2000 5 1 0 0 0 0 0 
+# RING_PT_INFO_LIST 
+# 35465 5560 35465 57600 
+# END_RING_PT_INFO_LIST 
+# VDD 2000 6 1 0 0 0 0 0 
+# RING_PT_INFO_LIST 
+# 5560 31580 65370 31580 
+# END_RING_PT_INFO_LIST 
+# END_NET_INFO_LIST 
+# END_PPCMD 2 
+
+# PPCMD 3 
+# setAddStripeMode -stacked_via_bottom_layer Metal1 -stacked_via_top_layer Metal6
+# 2 
+# 0 
+# 0 
+# 0 
+# 0 
+# 0 
+# BOX_LIST 
+# END_BOX_LIST 
+# NET_INFO_LIST 
+# END_NET_INFO_LIST 
+# END_PPCMD 3 
+
+# PPCMD 4 
+# setAddRingMode -stacked_via_bottom_layer Metal1 -stacked_via_top_layer Metal6
+# 1 
+# 0 
+# 0 
+# 0 
+# 0 
+# 0 
+# BOX_LIST 
+# END_BOX_LIST 
+# NET_INFO_LIST 
+# END_NET_INFO_LIST 
+# END_PPCMD 4 
+

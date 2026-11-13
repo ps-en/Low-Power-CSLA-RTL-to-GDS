@@ -1,0 +1,28 @@
+
+  =================
+   Message Summary
+  =================
+
+Num  Sev    Id                      Message Text                    
+--------------------------------------------------------------------
+  1 Info ELAB-1  Elaborating Design.                                
+  1 Info ELAB-3  Done Elaborating Design.                           
+  1 Info LBR-412 Created nominal operating condition.               
+                 The nominal operating condition represents either  
+                 the nominal PVT values if specified in the         
+                 library source, or the default PVT values (1.0,    
+                 1.0, 1.0).                                         
+  2 Info LBR-415 Found library cells that are unusable for mapping. 
+                 The number of unusable cells that is listed        
+                 depends on the setting of the 'information_level'  
+                 root attribute. If set to a value less than 6,     
+                 the list is limited to 10 unusable cells. If set   
+                 to a value equal to or higher than 6, all          
+                 unusable cells are listed.                         
+  2 Info WDO-212 Forcing flat compare.                              
+  2 Info WDO-600 'Conformal LEC12.1-p100' or later builds is        
+                 recommended for verification.                      
+                 The use of 'Conformal LEC12.1-p100' or later       
+                 builds is recommended to get better verification   
+                 results.                                           
+

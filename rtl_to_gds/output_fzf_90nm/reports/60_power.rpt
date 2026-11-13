@@ -1,0 +1,83 @@
+*----------------------------------------------------------------------------------------
+*	Encounter 13.10-p003_1 (32bit) 04/17/2013 15:43 (Linux 2.6)
+*	
+*
+* 	Date & Time:	2026-Nov-13 11:16:21 (2026-Nov-13 05:16:21 GMT)
+*
+*----------------------------------------------------------------------------------------
+*
+*	Design: csa_top
+*
+*	Liberty Libraries used: 
+*	        /home/buet/Downloads/digital/90nm/dig/lib/slow.lib
+*
+*	Power Domain used: 
+*		Rail:        VDD 	Voltage:        0.9 
+*
+*       Power View : worst
+*
+*       User-Defined Activity : N.A.
+*
+*       Activity File: N.A.
+*
+*       Hierarchical Global Activity: N.A.
+*
+*       Global Activity: N.A.
+*
+*       Sequential Element Activity: N.A.
+*
+*       Primary Input Activity: 0.200000
+*
+*       Default icg ratio: N.A.
+*
+*       Global Comb ClockGate Ratio: N.A.
+*
+*	Power Units = 1mW
+*
+*	Time Units = 1e-09 secs 
+*
+*       report_power -outfile output_fzf_90nm/reports/60_power.rpt
+*
+-----------------------------------------------------------------------------------------
+
+
+Total Power 
+-----------------------------------------------------------------------------------------
+Total Internal Power:        0.02206674 	   35.9725%
+Total Switching Power:       0.03627323 	   59.1314%
+Total Leakage Power:         0.00300343 	    4.8961%
+Total Power:                 0.06134339 
+-----------------------------------------------------------------------------------------
+
+
+Group                           Internal   Switching     Leakage       Total  Percentage 
+                                Power      Power         Power         Power  (%)        
+-----------------------------------------------------------------------------------------
+Sequential                             0           0           0           0           0 
+Macro                                  0           0           0           0           0 
+IO                                     0           0           0           0           0 
+Combinational                    0.02207     0.03627    0.003003     0.06134         100 
+Clock (Combinational)                  0           0           0           0           0 
+Clock (Sequential)                     0           0           0           0           0 
+-----------------------------------------------------------------------------------------
+Total                            0.02207     0.03627    0.003003     0.06134         100 
+-----------------------------------------------------------------------------------------
+
+
+Rail                  Voltage   Internal   Switching     Leakage       Total  Percentage 
+                                Power      Power         Power         Power  (%)        
+-----------------------------------------------------------------------------------------
+VDD                       0.9    0.02207     0.03627    0.003003     0.06134         100 
+
+
+-----------------------------------------------------------------------------------------
+*	Power Distribution Summary: 
+* 		Highest Average Power:                      g272 (ADDHX1): 	  0.003148 
+* 		Highest Leakage Power:        rca0/fa0/FE_RC_4_0 (XOR3X1): 	  0.000198 
+* 		Total Cap: 	1.15718e-12 F
+* 		Total instances in design:    47
+* 		Total instances in design with no power:     0
+*          Total instances in design with no activity:     0
+* 		Total Fillers and Decap:     0
+-----------------------------------------------------------------------------------------
+

@@ -1,0 +1,18 @@
+# Format: clock  timeReq  slackR/slackF  holdR/holdF  instName/pinName   # cycle(s)
+v_clk(R)->v_clk(R)	-0.100   0.318/*         0.100/*         Cout    1
+v_clk(R)->v_clk(R)	-0.100   */0.329         */0.100         Sum[0]    1
+v_clk(R)->v_clk(R)	-0.100   */0.338         */0.100         Sum[3]    1
+v_clk(R)->v_clk(R)	-0.100   */0.339         */0.100         Sum[2]    1
+v_clk(R)->v_clk(R)	-0.100   */0.350         */0.100         Sum[15]    1
+v_clk(R)->v_clk(R)	-0.100   */0.364         */0.100         Sum[8]    1
+v_clk(R)->v_clk(R)	-0.100   */0.365         */0.100         Sum[12]    1
+v_clk(R)->v_clk(R)	-0.100   */0.365         */0.100         Sum[4]    1
+v_clk(R)->v_clk(R)	-0.100   */0.374         */0.100         Sum[9]    1
+v_clk(R)->v_clk(R)	-0.100   */0.374         */0.100         Sum[10]    1
+v_clk(R)->v_clk(R)	-0.100   */0.375         */0.100         Sum[6]    1
+v_clk(R)->v_clk(R)	-0.100   */0.375         */0.100         Sum[5]    1
+v_clk(R)->v_clk(R)	-0.100   */0.377         */0.100         Sum[14]    1
+v_clk(R)->v_clk(R)	-0.100   */0.378         */0.100         Sum[13]    1
+v_clk(R)->v_clk(R)	-0.100   */0.381         */0.100         Sum[11]    1
+v_clk(R)->v_clk(R)	-0.100   */0.381         */0.100         Sum[7]    1
+v_clk(R)->v_clk(R)	-0.100   */0.403         */0.100         Sum[1]    1

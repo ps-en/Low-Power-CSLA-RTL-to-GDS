@@ -1,0 +1,18 @@
+# Format: clock  timeReq  slackR/slackF  setupR/setupF  instName/pinName   # cycle(s)
+v_clk(R)->v_clk(R)	4.000    0.039/*         1.000/*         Sum[15]    1
+v_clk(R)->v_clk(R)	4.000    0.084/*         1.000/*         Cout    1
+v_clk(R)->v_clk(R)	4.000    */0.118         */1.000         Sum[14]    1
+v_clk(R)->v_clk(R)	4.000    */0.277         */1.000         Sum[13]    1
+v_clk(R)->v_clk(R)	4.000    */0.434         */1.000         Sum[12]    1
+v_clk(R)->v_clk(R)	4.000    */0.617         */1.000         Sum[11]    1
+v_clk(R)->v_clk(R)	4.000    */0.784         */1.000         Sum[10]    1
+v_clk(R)->v_clk(R)	4.000    */0.948         */1.000         Sum[9]    1
+v_clk(R)->v_clk(R)	4.000    1.100/*         1.000/*         Sum[8]    1
+v_clk(R)->v_clk(R)	4.000    */1.273         */1.000         Sum[7]    1
+v_clk(R)->v_clk(R)	4.000    1.396/*         1.000/*         Sum[6]    1
+v_clk(R)->v_clk(R)	4.000    1.508/*         1.000/*         Sum[5]    1
+v_clk(R)->v_clk(R)	4.000    1.621/*         1.000/*         Sum[4]    1
+v_clk(R)->v_clk(R)	4.000    1.677/*         1.000/*         Sum[3]    1
+v_clk(R)->v_clk(R)	4.000    1.929/*         1.000/*         Sum[2]    1
+v_clk(R)->v_clk(R)	4.000    2.073/*         1.000/*         Sum[1]    1
+v_clk(R)->v_clk(R)	4.000    */2.312         */1.000         Sum[0]    1

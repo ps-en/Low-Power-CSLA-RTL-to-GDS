@@ -1,0 +1,86 @@
+#Copyright notice: Copyright 1997-2010 Cadence Design Systems, Inc. All rights reserved worldwide.
+
+
+ovf_setup -ungroup_separator { _ }
+
+ovf_uniquify \
+-module { csa_top } \
+{ { rca1 rca_4bit rca_4bit_3 } } 
+ovf_uniquify \
+-module { csa_top } \
+{ { rca2 rca_4bit rca_4bit_3 } } 
+ovf_uniquify \
+-module { csa_top } \
+{ { rca3 rca_4bit rca_4bit_3 } } 
+ovf_uniquify \
+-module { rca_4bit_3 } \
+{ { fa0 full_adder full_adder_8 } } 
+ovf_uniquify \
+-module { rca_4bit } \
+{ { fa1 full_adder full_adder_15 } } 
+ovf_uniquify \
+-module { rca_4bit } \
+{ { fa2 full_adder full_adder_15 } } 
+ovf_uniquify \
+-module { rca_4bit } \
+{ { fa3 full_adder full_adder_15 } } 
+ovf_uniquify \
+-module { rca_4bit_3 } \
+{ { fa1 full_adder full_adder_15 } } 
+ovf_uniquify \
+-module { rca_4bit_3 } \
+{ { fa2 full_adder full_adder_15 } } 
+ovf_uniquify \
+-module { rca_4bit_3 } \
+{ { fa3 full_adder full_adder_15 } } 
+ovf_uniquify \
+-module { rca_4bit } \
+{ { fa1 full_adder_15 full_adder_1 } } 
+ovf_uniquify \
+-module { csa_top } \
+{ { rca2 rca_4bit_3 rca_4bit_2 } } 
+ovf_uniquify \
+-module { rca_4bit_2 } \
+{ { fa2 full_adder_15 full_adder_10 } } 
+ovf_uniquify \
+-module { csa_top } \
+{ { rca1 rca_4bit_3 rca_4bit_1 } } 
+ovf_uniquify \
+-module { rca_4bit_3 } \
+{ { fa1 full_adder_15 full_adder_13 } } 
+ovf_uniquify \
+-module { rca_4bit_3 } \
+{ { fa2 full_adder_15 full_adder_14 } } 
+ovf_uniquify \
+-module { rca_4bit } \
+{ { fa2 full_adder_15 full_adder_2 } } 
+ovf_uniquify \
+-module { rca_4bit_1 } \
+{ { fa1 full_adder_15 full_adder_5 } } 
+ovf_uniquify \
+-module { rca_4bit_1 } \
+{ { fa2 full_adder_15 full_adder_6 } } 
+ovf_uniquify \
+-module { rca_4bit_2 } \
+{ { fa1 full_adder_15 full_adder_9 } } 
+ovf_uniquify \
+-module { rca_4bit_3 } \
+{ { fa0 full_adder_8 full_adder_12 } } 
+ovf_uniquify \
+-module { rca_4bit } \
+{ { fa3 full_adder_15 full_adder_11 } } 
+ovf_uniquify \
+-module { rca_4bit_1 } \
+{ { fa3 full_adder_15 full_adder_11 } } 
+ovf_uniquify \
+-module { rca_4bit_2 } \
+{ { fa3 full_adder_15 full_adder_11 } } 
+ovf_uniquify \
+-module { rca_4bit } \
+{ { fa3 full_adder_11 full_adder_3 } } 
+ovf_uniquify \
+-module { rca_4bit_1 } \
+{ { fa3 full_adder_11 full_adder_7 } } 
+ovf_uniquify \
+-module { rca_4bit_1 } \
+{ { fa0 full_adder_8 full_adder_4 } } 
